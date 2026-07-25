@@ -1,0 +1,57 @@
+{
+    "name": "sticky-live-preview",
+    "displayName": "Sticky Live Preview",
+    "description": "Right-click any HTML file and preview it in a floating window that stays on top of your editor. Auto-refresh on save. Powered by Chrome or Edge.",
+    "version": "2.1.0",
+    "publisher": "idealmediapro",
+    "homepage": "https://idealmediapro.com",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/ideal-media-pro/sticky-live-preview"
+    },
+    "bugs": {
+        "url": "https://github.com/ideal-media-pro/sticky-live-preview/issues"
+    },
+    "license": "MIT",
+    "engines": {
+        "vscode": "^1.60.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "icon": "icon.png",
+    "keywords": [
+        "mobile",
+        "preview",
+        "responsive",
+        "viewport",
+        "sticky",
+        "floating",
+        "live preview",
+        "phone"
+    ],
+    "activationEvents": [
+        "onStartupFinished",
+        "onLanguage:html",
+        "onCommand:floatingMobilePreview.start"
+    ],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "floatingMobilePreview.start",
+                "title": "Sticky Live Preview"
+            }
+        ],
+        "menus": {
+            "editor/context": [
+                {
+                    "command": "floatingMobilePreview.start",
+                    "group": "navigation",
+                    "when": "editorLangId == html"
+                }
+            ]
+        }
+    }
+}
+
