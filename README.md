@@ -22,6 +22,14 @@ Right-click any HTML file and preview it in a floating window that stays on top 
 5. Edit + save → preview auto-refreshes
 6. Drag the window anywhere or resize it
 
+## Screenshots
+
+![Device switcher](media/screenshot-1.png)
+*Device switcher with responsive mode, 15 presets, and custom W×H input*
+
+![Floating window on top of editor](media/screenshot-2.png)
+*Floating Chrome window stays on top of your editor*
+
 ## Requirements
 
 - VS Code 1.60.0 or higher

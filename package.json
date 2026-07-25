@@ -2,7 +2,7 @@
     "name": "sticky-live-preview",
     "displayName": "Sticky Live Preview",
     "description": "Right-click any HTML file and preview it in a floating window that stays on top of your editor. Auto-refresh on save. Powered by Chrome or Edge.",
-    "version": "2.1.0",
+    "version": "2.1.1",
     "publisher": "idealmediapro",
     "homepage": "https://idealmediapro.com",
     "repository": {
@@ -54,4 +54,5 @@
         }
     }
 }
+
 
